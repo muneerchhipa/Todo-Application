@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="desk">
+        <div class="pad">
+            <div class="holes" aria-hidden="true"></div>
+
+            <div class="sheet">
+                <header class="sheet-head">
+                    <span class="eyebrow">today's list</span>
+                    <h1>Todo</h1>
+                </header>
+
+                <div class="add-row">
+                    <input type="text" id="inp" placeholder="Write a new task…" autocomplete="off">
+                    <div class="btn-row">
+                        <button class="btn btn-add" onclick="addTodo()">Add</button>
+                        <button class="btn btn-update" onclick="updateTodo()">Update</button>
+                    </div>
+                </div>
+
+                <ul id="ul"></ul>
+
+                <footer class="sheet-foot">
+                    <button class="btn-clear" onclick="deleteAll()">Clear all</button>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
